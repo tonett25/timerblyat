@@ -785,7 +785,7 @@
         <div class="radio-screen">
           <div class="radio-freq-row">
             <div class="radio-freq" id="radioFreq">102.5 FM</div>
-            <div class="radio-name" id="radioName">Наши треки (1/4)</div>
+            <div class="radio-name" id="radioName">pizdec fm (1/4)</div>
           </div>
           <div class="radio-desc">
             <span id="radioDesc">music.mp3 • #painhub</span>
@@ -868,7 +868,7 @@
   const stations = [
     {
       freq: '102.5 FM',
-      name: 'Наши треки (1/4)',
+      name: 'pizdec fm (1/4)',
       desc: 'music.mp3 • #painhub',
       pos: '10%',
       type: 'mp3',
@@ -943,7 +943,7 @@
     bgMusic.volume = 0.65;
 
     if (currentPhase === 'arrived' && currentStation === 0) {
-      document.getElementById('radioName').innerText = `Наши треки (${mp3Index + 1}/4)`;
+      document.getElementById('radioName').innerText = `pizdec fm (${mp3Index + 1}/4)`;
       document.getElementById('radioDesc').innerText = `${track.file} • ${track.title}`;
       streamStatus.innerText = 'ЛОКАЛЬНЫЙ';
     }
@@ -1151,7 +1151,7 @@
 
     if (st.type === 'mp3') {
       const track = st.tracks[mp3Index];
-      document.getElementById('radioName').innerText = `Наши треки (${mp3Index + 1}/4)`;
+      document.getElementById('radioName').innerText = `pizdec fm (${mp3Index + 1}/4)`;
       document.getElementById('radioDesc').innerText = `${track.file} • ${track.title}`;
     } else {
       document.getElementById('radioName').innerText = st.name;
