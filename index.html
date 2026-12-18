@@ -3,63 +3,63 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-  <title>5 декабря • Обратный отсчёт</title>
+  <title>3 января • Обратный отсчёт</title>
   <style>
     :root {
-      --bg: #070913;
-      --card-bg: rgba(18, 22, 38, 0.65);
-      --card-border: rgba(255, 255, 255, 0.08);
-      --accent: #ff3366;
-      --accent-soft: #ff8fa3;
-      --orb1: rgba(255, 51, 102, 0.45);
-      --orb2: rgba(138, 43, 226, 0.35);
-      --title-grad: linear-gradient(135deg, #ff4d6d 0%, #ff8fa3 100%);
-      --card-glow: 0 12px 30px rgba(0, 0, 0, 0.45);
+      --bg: #050711;
+      --card-bg: rgba(16, 20, 36, 0.62);
+      --card-border: rgba(255, 255, 255, 0.1);
+      --accent: #38bdf8;
+      --accent-soft: #a5f3fc;
+      --orb1: rgba(56, 189, 248, 0.42);
+      --orb2: rgba(139, 92, 246, 0.36);
+      --title-grad: linear-gradient(135deg, #e0f2fe 0%, #38bdf8 50%, #a855f7 100%);
+      --card-glow: 0 12px 32px rgba(0, 0, 0, 0.48), inset 0 1px 0 rgba(255,255,255,0.12);
       --text: #f5f7fc;
-      --subtext: #8d95af;
+      --subtext: #8d9bb8;
       --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
     }
 
-    /* Фаза 2: <= 3 дней — Интригующая морозная зима */
+    /* Фаза 2: <= 3 дней — Глубокая январская метель */
     body[data-phase="winter"] {
-      --bg: #050c18;
-      --card-bg: rgba(12, 26, 48, 0.62);
-      --card-border: rgba(147, 213, 255, 0.24);
-      --accent: #56ccf2;
-      --accent-soft: #a5e8ff;
-      --orb1: rgba(56, 189, 248, 0.42);
-      --orb2: rgba(99, 102, 241, 0.36);
-      --title-grad: linear-gradient(135deg, #e0f2fe 0%, #7dd3fc 50%, #818cf8 100%);
-      --card-glow: 0 12px 35px rgba(14, 165, 233, 0.2), inset 0 0 18px rgba(186, 230, 253, 0.08);
-      --subtext: #9bb4d4;
+      --bg: #030b16;
+      --card-bg: rgba(10, 26, 48, 0.62);
+      --card-border: rgba(147, 213, 255, 0.28);
+      --accent: #7dd3fc;
+      --accent-soft: #e0f2fe;
+      --orb1: rgba(56, 189, 248, 0.5);
+      --orb2: rgba(99, 102, 241, 0.4);
+      --title-grad: linear-gradient(135deg, #ffffff 0%, #7dd3fc 50%, #818cf8 100%);
+      --card-glow: 0 14px 36px rgba(14, 165, 233, 0.24), inset 0 0 18px rgba(186, 230, 253, 0.12);
+      --subtext: #9bbcd9;
     }
 
-    /* Фаза 3: <= 24 часов — Напряжённое финальное ожидание */
+    /* Фаза 3: <= 24 часов — Финальный отсчёт */
     body[data-phase="final"] {
       --bg: #11050c;
-      --card-bg: rgba(36, 10, 24, 0.72);
-      --card-border: rgba(255, 77, 109, 0.38);
+      --card-bg: rgba(34, 10, 24, 0.72);
+      --card-border: rgba(255, 77, 109, 0.42);
       --accent: #ff2a5f;
       --accent-soft: #ffd166;
-      --orb1: rgba(255, 42, 95, 0.55);
-      --orb2: rgba(246, 196, 69, 0.34);
+      --orb1: rgba(255, 42, 95, 0.58);
+      --orb2: rgba(246, 196, 69, 0.36);
       --title-grad: linear-gradient(135deg, #ff2a5f 0%, #ff758f 50%, #ffd166 100%);
-      --card-glow: 0 0 30px rgba(255, 42, 95, 0.32), inset 0 0 16px rgba(255, 209, 102, 0.08);
-      --subtext: #c9a3b4;
+      --card-glow: 0 0 32px rgba(255, 42, 95, 0.34), inset 0 0 16px rgba(255, 209, 102, 0.1);
+      --subtext: #d1a3b7;
     }
 
-    /* Фаза 4: 00:00:00 — 5 декабря наступило + Радио/ТВ */
+    /* Фаза 4: 00:00:00 — 3 января наступило */
     body[data-phase="arrived"] {
-      --bg: #0c0714;
-      --card-bg: rgba(28, 16, 40, 0.75);
-      --card-border: rgba(255, 143, 163, 0.4);
-      --accent: #ff4d6d;
-      --accent-soft: #f6c445;
-      --orb1: rgba(255, 77, 109, 0.52);
-      --orb2: rgba(246, 196, 69, 0.42);
-      --title-grad: linear-gradient(135deg, #ffd166 0%, #ff758f 55%, #ff4d6d 100%);
-      --card-glow: 0 0 35px rgba(255, 77, 109, 0.35);
-      --subtext: #cbbcd6;
+      --bg: #0b0614;
+      --card-bg: rgba(26, 15, 42, 0.78);
+      --card-border: rgba(255, 209, 102, 0.45);
+      --accent: #ffd166;
+      --accent-soft: #ff8fa3;
+      --orb1: rgba(255, 77, 109, 0.55);
+      --orb2: rgba(246, 196, 69, 0.48);
+      --title-grad: linear-gradient(135deg, #ffd166 0%, #ff758f 55%, #38bdf8 100%);
+      --card-glow: 0 0 38px rgba(255, 209, 102, 0.32);
+      --subtext: #d4c4e0;
     }
 
     * {
@@ -78,7 +78,7 @@
       display: flex;
       justify-content: center;
       align-items: center;
-      padding: 24px 16px 40px;
+      padding: 24px 16px 44px;
       overflow-x: hidden;
       position: relative;
       transition: background-color 1s ease;
@@ -91,23 +91,30 @@
       border-radius: 50%;
       pointer-events: none;
       z-index: 1;
-      transition: background 1s ease, opacity 1s ease;
+      transition: background 1s ease;
+      animation: floatOrb 9s infinite ease-in-out alternate;
     }
 
     .glow-orb-1 {
-      top: -12%;
-      width: 400px;
-      height: 400px;
+      top: -14%;
+      width: 420px;
+      height: 420px;
       background: radial-gradient(circle, var(--orb1) 0%, transparent 70%);
-      filter: blur(65px);
+      filter: blur(70px);
     }
 
     .glow-orb-2 {
-      bottom: -16%;
-      width: 440px;
-      height: 440px;
+      bottom: -18%;
+      width: 460px;
+      height: 460px;
       background: radial-gradient(circle, var(--orb2) 0%, transparent 70%);
-      filter: blur(85px);
+      filter: blur(90px);
+      animation-delay: -4s;
+    }
+
+    @keyframes floatOrb {
+      0% { transform: translateX(-52%) scale(0.96); }
+      100% { transform: translateX(-48%) scale(1.06); }
     }
 
     .frost-vignette {
@@ -116,13 +123,11 @@
       pointer-events: none;
       z-index: 3;
       opacity: 0;
-      box-shadow: inset 0 0 90px rgba(125, 211, 252, 0.28), inset 0 0 28px rgba(224, 242, 254, 0.22);
+      box-shadow: inset 0 0 95px rgba(125, 211, 252, 0.3), inset 0 0 30px rgba(224, 242, 254, 0.22);
       transition: opacity 1.2s ease;
     }
 
-    body[data-phase="winter"] .frost-vignette {
-      opacity: 1;
-    }
+    body[data-phase="winter"] .frost-vignette { opacity: 1; }
 
     .heartbeat-vignette {
       position: fixed;
@@ -130,17 +135,17 @@
       pointer-events: none;
       z-index: 3;
       opacity: 0;
-      box-shadow: inset 0 0 95px rgba(255, 42, 95, 0.32);
+      box-shadow: inset 0 0 95px rgba(255, 42, 95, 0.34);
       transition: opacity 1s ease;
     }
 
     body[data-phase="final"] .heartbeat-vignette {
       opacity: 1;
-      animation: pulseVignette 1.8s infinite ease-in-out;
+      animation: pulseVignette 1.7s infinite ease-in-out;
     }
 
     @keyframes pulseVignette {
-      0%, 100% { opacity: 0.45; }
+      0%, 100% { opacity: 0.4; }
       50% { opacity: 1; }
     }
 
@@ -151,7 +156,7 @@
       z-index: 2;
     }
 
-    /* Кнопка музыки в правом верхнем углу */
+    /* Кнопка музыки */
     .music-pill {
       position: fixed;
       top: 16px;
@@ -173,9 +178,7 @@
       transition: transform 0.15s ease, border-color 0.4s ease;
     }
 
-    .music-pill:active {
-      transform: scale(0.94);
-    }
+    .music-pill:active { transform: scale(0.94); }
 
     .eq-bars {
       display: inline-flex;
@@ -190,7 +193,6 @@
       height: 4px;
       background: var(--accent-soft);
       border-radius: 2px;
-      transition: height 0.2s;
     }
 
     .music-pill.playing .eq-bars i:nth-child(1) { animation: eq 0.7s infinite alternate; }
@@ -208,7 +210,7 @@
       display: flex;
       flex-direction: column;
       align-items: center;
-      gap: 20px;
+      gap: 18px;
       position: relative;
       z-index: 10;
     }
@@ -217,17 +219,16 @@
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      background: rgba(255, 255, 255, 0.045);
+      background: rgba(255, 255, 255, 0.05);
       border: 1px solid var(--card-border);
       border-radius: 99px;
       padding: 8px 18px;
       font-size: 13px;
       font-weight: 600;
-      letter-spacing: 0.6px;
+      letter-spacing: 0.5px;
       backdrop-filter: blur(16px);
       color: #e2e8f0;
       box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
-      transition: border-color 0.8s ease;
       cursor: pointer;
     }
 
@@ -240,43 +241,60 @@
       animation: pulse 2s infinite ease-in-out;
     }
 
-    body[data-phase="final"] .badge-dot {
-      animation: pulse 0.9s infinite ease-in-out;
-    }
+    body[data-phase="final"] .badge-dot { animation: pulse 0.85s infinite ease-in-out; }
 
     @keyframes pulse {
       0%, 100% { transform: scale(1); opacity: 1; }
-      50% { transform: scale(1.4); opacity: 0.55; }
+      50% { transform: scale(1.45); opacity: 0.55; }
     }
 
     .header-box {
       text-align: center;
       display: flex;
       flex-direction: column;
-      gap: 8px;
+      gap: 6px;
     }
 
     .title {
-      font-size: 32px;
+      font-size: 34px;
       font-weight: 800;
-      letter-spacing: -0.8px;
-      line-height: 1.15;
+      letter-spacing: -0.9px;
+      line-height: 1.12;
     }
 
     .title span {
       background: var(--title-grad);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
-      filter: drop-shadow(0 0 22px var(--orb1));
+      filter: drop-shadow(0 0 24px var(--orb1));
     }
 
     .subtitle {
       font-size: 14px;
       color: var(--subtext);
-      line-height: 1.5;
-      transition: color 0.8s ease;
+      line-height: 1.45;
     }
 
+    .phase-whisper {
+      display: none;
+      width: 100%;
+      text-align: center;
+      font-size: 12px;
+      letter-spacing: 1.3px;
+      text-transform: uppercase;
+      color: var(--accent-soft);
+      padding: 6px 12px;
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px dashed var(--card-border);
+    }
+
+    body[data-phase="winter"] .phase-whisper,
+    body[data-phase="final"] .phase-whisper {
+      display: block;
+    }
+
+    /* Сетка таймера */
     .timer-grid {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
@@ -293,38 +311,42 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      backdrop-filter: blur(20px);
+      backdrop-filter: blur(22px);
       box-shadow: var(--card-glow);
       position: relative;
       overflow: hidden;
-      transition: background 0.8s ease, border-color 0.8s ease, box-shadow 0.8s ease, transform 0.25s ease;
+      transition: background 0.8s ease, border-color 0.8s ease, box-shadow 0.8s ease, transform 0.2s ease;
+    }
+
+    .time-card.tick {
+      transform: scale(1.03);
     }
 
     .time-card::before {
       content: '';
       position: absolute;
       top: 0;
-      left: 15%;
-      right: 15%;
+      left: 14%;
+      right: 14%;
       height: 1px;
-      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.35), transparent);
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
     }
 
     body[data-phase="winter"] .time-card::after {
       content: '';
       position: absolute;
       inset: 0;
-      background: linear-gradient(125deg, rgba(255, 255, 255, 0.12) 0%, transparent 45%, rgba(125, 211, 252, 0.08) 100%);
+      background: linear-gradient(125deg, rgba(255, 255, 255, 0.14) 0%, transparent 45%, rgba(125, 211, 252, 0.1) 100%);
       pointer-events: none;
     }
 
     body[data-phase="final"] .time-card {
-      animation: cardBeat 2s infinite ease-in-out;
+      animation: cardBeat 1.8s infinite ease-in-out;
     }
 
     @keyframes cardBeat {
       0%, 100% { border-color: rgba(255, 42, 95, 0.35); transform: translateY(0); }
-      50% { border-color: rgba(255, 209, 102, 0.65); transform: translateY(-2px); }
+      50% { border-color: rgba(255, 209, 102, 0.7); transform: translateY(-2px); }
     }
 
     .time-val {
@@ -346,49 +368,60 @@
       margin-top: 8px;
     }
 
-    .status-panel {
+    /* Прогресс-бар ожидания */
+    .progress-card {
       width: 100%;
       background: var(--card-bg);
       border: 1px solid var(--card-border);
       border-radius: 18px;
-      padding: 14px 18px;
+      padding: 13px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      backdrop-filter: blur(20px);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+    }
+
+    .progress-meta {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      font-size: 13px;
+      font-size: 12px;
       color: #cfd6e8;
-      backdrop-filter: blur(20px);
-      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
-      transition: border-color 0.8s ease, background 0.8s ease;
     }
 
-    .status-panel span:last-child {
+    .progress-meta strong {
       font-family: ui-monospace, SFMono-Regular, monospace;
       color: var(--accent-soft);
-      font-weight: 700;
     }
 
-    .phase-whisper {
-      display: none;
+    .progress-track {
       width: 100%;
-      text-align: center;
-      font-size: 12px;
-      letter-spacing: 1.4px;
-      text-transform: uppercase;
-      color: var(--accent-soft);
-      opacity: 0.9;
-      padding: 6px 12px;
-      border-radius: 12px;
-      background: rgba(255, 255, 255, 0.03);
-      border: 1px dashed var(--card-border);
+      height: 8px;
+      background: rgba(255, 255, 255, 0.08);
+      border-radius: 99px;
+      overflow: hidden;
+      position: relative;
     }
 
-    body[data-phase="winter"] .phase-whisper,
-    body[data-phase="final"] .phase-whisper {
-      display: block;
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      border-radius: 99px;
+      background: var(--title-grad);
+      box-shadow: 0 0 12px var(--orb1);
+      transition: width 0.6s ease;
     }
 
-    /* БЛОК ПРИ ИСТЕЧЕНИИ ТАЙМЕРА (00:00:00) + МЕДИАЦЕНТР */
+    .status-row {
+      display: flex;
+      justify-content: space-between;
+      font-size: 11px;
+      color: var(--subtext);
+      font-family: ui-monospace, SFMono-Regular, monospace;
+    }
+
+    /* БЛОК 00:00:00 + МЕДИАЦЕНТР */
     .arrived-wrap {
       display: none;
       width: 100%;
@@ -407,40 +440,39 @@
     }
 
     .arrival-banner {
-      background: linear-gradient(135deg, rgba(255, 77, 109, 0.2), rgba(246, 196, 69, 0.14));
-      border: 1px solid rgba(255, 143, 163, 0.45);
+      background: linear-gradient(135deg, rgba(255, 209, 102, 0.18), rgba(255, 77, 109, 0.18));
+      border: 1px solid rgba(255, 209, 102, 0.45);
       border-radius: 20px;
       padding: 16px;
       text-align: center;
       backdrop-filter: blur(18px);
-      box-shadow: 0 0 32px rgba(255, 77, 109, 0.22);
+      box-shadow: 0 0 34px rgba(255, 209, 102, 0.2);
     }
 
     .arrival-banner h2 {
-      font-size: 18px;
+      font-size: 19px;
       font-weight: 800;
       color: #ffd166;
-      margin-bottom: 6px;
+      margin-bottom: 5px;
       letter-spacing: 0.4px;
     }
 
     .arrival-banner p {
       font-size: 13px;
       color: #f1e6f7;
-      line-height: 1.48;
+      line-height: 1.45;
     }
 
-    /* МЕДИА-КОМБАЙН: ОНЛАЙН-РАДИО + ВИДЕОКАНАЛЫ */
     .media-card {
-      background: rgba(14, 12, 24, 0.88);
-      border: 1px solid rgba(255, 143, 163, 0.32);
+      background: rgba(12, 12, 24, 0.9);
+      border: 1px solid rgba(255, 255, 255, 0.16);
       border-radius: 22px;
       padding: 16px;
       display: flex;
       flex-direction: column;
       gap: 12px;
-      backdrop-filter: blur(20px);
-      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.55);
+      backdrop-filter: blur(22px);
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.58);
     }
 
     .media-top {
@@ -473,9 +505,8 @@
     }
 
     .m-tab.active {
-      background: #ff4d6d;
-      color: #fff;
-      box-shadow: 0 2px 10px rgba(255, 77, 109, 0.4);
+      background: var(--accent);
+      color: #050711;
     }
 
     .on-air {
@@ -497,9 +528,8 @@
       animation: pulse 1.2s infinite;
     }
 
-    /* ЭКРАН РАДИО */
     .radio-screen {
-      background: #07060d;
+      background: #06060d;
       border: 1px solid rgba(255, 255, 255, 0.1);
       border-radius: 14px;
       padding: 12px 14px;
@@ -520,7 +550,7 @@
       font-size: 22px;
       font-weight: 800;
       color: #ffd166;
-      text-shadow: 0 0 14px rgba(255, 209, 102, 0.45);
+      text-shadow: 0 0 14px rgba(255, 209, 102, 0.4);
       white-space: nowrap;
     }
 
@@ -547,7 +577,7 @@
 
     .radio-scale {
       position: relative;
-      height: 16px;
+      height: 14px;
       background: repeating-linear-gradient(
         90deg,
         rgba(255, 255, 255, 0.18) 0px,
@@ -570,6 +600,34 @@
       transition: left 0.4s cubic-bezier(0.22, 1, 0.36, 1);
     }
 
+    /* Мини-панель переключения 4 локальных треков */
+    .track-bar {
+      display: none;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 10px;
+      padding: 6px 8px;
+      font-size: 11px;
+      color: #cbd5e1;
+    }
+
+    .track-bar.visible { display: flex; }
+
+    .t-btn {
+      background: rgba(255, 255, 255, 0.08);
+      border: none;
+      color: #fff;
+      border-radius: 6px;
+      padding: 4px 10px;
+      font-size: 12px;
+      cursor: pointer;
+    }
+
+    .t-btn:active { transform: scale(0.92); }
+
     .radio-controls {
       display: grid;
       grid-template-columns: 1fr 1.5fr 1fr;
@@ -589,30 +647,21 @@
       transition: background 0.15s, transform 0.1s;
     }
 
-    .r-btn:active {
-      transform: scale(0.95);
-      background: rgba(255, 255, 255, 0.16);
-    }
+    .r-btn:active { transform: scale(0.95); }
 
     .r-btn.play {
       background: linear-gradient(135deg, #ff4d6d, #c9184a);
       border-color: rgba(255, 255, 255, 0.25);
     }
 
-    /* ЭКРАН ВИДЕОКАНАЛОВ (TV / ЭФИРЫ) */
     .tv-box {
       display: none;
       flex-direction: column;
       gap: 10px;
     }
 
-    .tv-box.active {
-      display: flex;
-    }
-
-    .radio-box.hidden {
-      display: none;
-    }
+    .tv-box.active { display: flex; }
+    .radio-box.hidden { display: none; }
 
     .tv-frame-wrap {
       position: relative;
@@ -648,7 +697,6 @@
       text-align: left;
       cursor: pointer;
       font-family: inherit;
-      transition: all 0.2s;
     }
 
     .ch-btn span {
@@ -660,12 +708,19 @@
     }
 
     .ch-btn.active {
-      background: rgba(255, 77, 109, 0.22);
-      border-color: #ff4d6d;
+      background: rgba(56, 189, 248, 0.2);
+      border-color: #38bdf8;
       color: #fff;
     }
 
-    /* Скрытая панель предпросмотра фаз */
+    /* Подсказка про тап-салют */
+    .tap-hint {
+      font-size: 11px;
+      color: rgba(255, 255, 255, 0.32);
+      letter-spacing: 0.4px;
+    }
+
+    /* Скрытая панель предпросмотра фаз (5 тапов по верхнему бейджу) */
     .preview-dock {
       display: none;
       position: fixed;
@@ -685,9 +740,7 @@
       backdrop-filter: blur(12px);
     }
 
-    .preview-dock.open {
-      display: flex;
-    }
+    .preview-dock.open { display: flex; }
 
     .p-btn {
       background: rgba(255, 255, 255, 0.08);
@@ -701,8 +754,9 @@
     }
 
     .p-btn.active {
-      background: #ff4d6d;
-      border-color: #ff8fa3;
+      background: #38bdf8;
+      border-color: #7dd3fc;
+      color: #050711;
     }
   </style>
 </head>
@@ -730,45 +784,54 @@
 
   <div class="badge" id="routeBadge" onclick="handleBadgeTap()">
     <div class="badge-dot"></div>
-    <span>Поезд 2+5 • Вологда ➔ Москва</span>
+    <span>2027 • 03.01.2027</span>
   </div>
 
   <div class="header-box">
-    <h1 class="title">До <span>5 декабря</span></h1>
-    <p class="subtitle">Скоро.</p>
+    <h1 class="title">До <span>3 января</span></h1>
+    <p class="subtitle">Мама отпусти</p>
   </div>
 
-  <div class="phase-whisper" id="phaseWhisper">❄️ пэинхаб</div>
+  <div class="phase-whisper" id="phaseWhisper">❄️ Осталось совсем чуть-чуть</div>
 
   <div class="timer-grid">
-    <div class="time-card">
+    <div class="time-card" id="cardD">
       <div class="time-val" id="days">00</div>
       <div class="time-lbl">дней</div>
     </div>
-    <div class="time-card">
+    <div class="time-card" id="cardH">
       <div class="time-val" id="hours">00</div>
       <div class="time-lbl">часов</div>
     </div>
-    <div class="time-card">
+    <div class="time-card" id="cardM">
       <div class="time-val" id="minutes">00</div>
       <div class="time-lbl">минут</div>
     </div>
-    <div class="time-card">
+    <div class="time-card" id="cardS">
       <div class="time-val" id="seconds">00</div>
       <div class="time-lbl">секунд</div>
     </div>
   </div>
 
-  <div class="status-panel">
-    <span>Точка назначения</span>
-    <span>05.12 • 00:00:00</span>
+  <div class="progress-card">
+    <div class="progress-meta">
+      <span>Прогресс ожидания</span>
+      <strong id="progressPct">0.0%</strong>
+    </div>
+    <div class="progress-track">
+      <div class="progress-fill" id="progressFill"></div>
+    </div>
+    <div class="status-row">
+      <span>СТАРТ: 18.12.2026</span>
+      <span>ФИНИШ: 03.01.2027</span>
+    </div>
   </div>
 
-  <!-- Появляется ровно в 00:00:00 -->
+  <!-- Появляется ровно в 00:00:00 3 января 2027 -->
   <div class="arrived-wrap" id="arrivedWrap">
     <div class="arrival-banner">
-      <h2>✨ 5 ДЕКАБРЯ НАСТУПИЛО</h2>
-      <p>Время вышло. Этот день ебать настал.</p>
+      <h2>✨ 3 ЯНВАРЯ НАСТУПИЛО</h2>
+      <p>Таймер на нуле. Время включать эфир.</p>
     </div>
 
     <div class="media-card">
@@ -777,33 +840,40 @@
           <button class="m-tab active" id="tabRadio" onclick="switchMediaMode('radio')">📻 Радио</button>
           <button class="m-tab" id="tabTv" onclick="switchMediaMode('tv')">📺 Каналы</button>
         </div>
-        <span class="on-air"><i></i> LIVE 2+5</span>
+        <span class="on-air"><i></i> LIVE 2027</span>
       </div>
 
-      <!-- РЕЖИМ 1: РАБОЧЕЕ ОНЛАЙН-РАДИО -->
+      <!-- РЕЖИМ 1: РАДИО -->
       <div class="radio-box" id="radioBox">
         <div class="radio-screen">
           <div class="radio-freq-row">
             <div class="radio-freq" id="radioFreq">102.5 FM</div>
-            <div class="radio-name" id="radioName">pizdec fm (1/4)</div>
+            <div class="radio-name" id="radioName">Наши треки (1/4)</div>
           </div>
           <div class="radio-desc">
-            <span id="radioDesc">music.mp3 • #painhub</span>
+            <span id="radioDesc">music.mp3 • Трек 1</span>
             <span class="stream-status" id="streamStatus">ГОТОВ</span>
           </div>
-          <div class="radio-scale" style="margin-top:6px;">
+          <div class="radio-scale">
             <div class="radio-needle" id="radioNeedle"></div>
           </div>
         </div>
 
-        <div class="radio-controls" style="margin-top:10px;">
+        <!-- Ручное переключение между 4 локальными треками -->
+        <div class="track-bar visible" id="trackBar">
+          <button class="t-btn" onclick="prevLocalTrack()">⏮ Пред.</button>
+          <span id="trackLabel">Трек 1 из 4</span>
+          <button class="t-btn" onclick="nextLocalTrack()">След. ⏭</button>
+        </div>
+
+        <div class="radio-controls" style="margin-top:8px;">
           <button class="r-btn" onclick="switchStation(-1)">◀ Волна</button>
           <button class="r-btn play" id="radioPlayBtn" onclick="toggleRadioPlay()">▶ Включить</button>
           <button class="r-btn" onclick="switchStation(1)">Волна ▶</button>
         </div>
       </div>
 
-      <!-- РЕЖИМ 2: РАБОЧИЕ ВИДЕО/АУДИО КАНАЛЫ -->
+      <!-- РЕЖИМ 2: ВИДЕОКАНАЛЫ -->
       <div class="tv-box" id="tvBox">
         <div class="tv-frame-wrap">
           <iframe id="tvFrame"
@@ -816,15 +886,15 @@
         <div class="tv-channels">
           <button class="ch-btn active" onclick="selectTvChannel(0, this)">
             🎧 Lofi Girl 24/7
-            <span>ночной чилл-биты</span>
+            <span>ночные чилл-биты</span>
           </button>
           <button class="ch-btn" onclick="selectTvChannel(1, this)">
             🚆 Поезд в метель
-            <span>вид из кабины РЖД/Европы</span>
+            <span>вид из кабины</span>
           </button>
           <button class="ch-btn" onclick="selectTvChannel(2, this)">
             🌃 Ночной Synthwave
-            <span>неон и трасса в ночь</span>
+            <span>неон и трасса</span>
           </button>
           <button class="ch-btn" onclick="selectTvChannel(3, this)">
             🔥 Зимний камин
@@ -832,13 +902,13 @@
           </button>
         </div>
       </div>
-
     </div>
   </div>
 
+  <div class="tap-hint">Тапни в любом месте экрана для искр ✨</div>
 </div>
 
-<!-- Скрытая панель тестирования стадий (5 тапов по бейджу "Поезд 2+5") -->
+<!-- Скрытая панель предпросмотра фаз (5 тапов по бейджу "2027 • 03.01.2027") -->
 <div class="preview-dock" id="previewDock">
   <button class="p-btn active" onclick="setPreview('live', this)">Реал</button>
   <button class="p-btn" onclick="setPreview('normal', this)">Обычный</button>
@@ -848,14 +918,18 @@
 </div>
 
 <script>
+  // --- ДАТЫ ---
+  const START_TS = new Date(2026, 11, 18, 0, 0, 0).getTime(); // 18 декабря 2026
+  const TARGET_TS = new Date(2027, 0, 3, 0, 0, 0).getTime();  // 3 января 2027
+
   // --- СОСТОЯНИЕ ---
   let previewMode = 'live';
   let currentPhase = 'normal';
-  let mediaMode = 'radio';
   let badgeTaps = 0;
   let badgeTapTimer = null;
+  let lastSec = -1;
 
-  // --- АУДИО И ВИДЕО КАНАЛЫ ---
+  // --- АУДИО И КАНАЛЫ ---
   let actx = null;
   let audioOn = false;
   let mp3Failed = false;
@@ -864,63 +938,61 @@
   let synthStep = 0;
   let currentStation = 0;
 
-  // 4 локальных трека на волне 102.5 FM + рабочие HTTPS-радиопотоки
   const stations = [
     {
       freq: '102.5 FM',
-      name: 'pizdec fm (1/4)',
-      desc: 'music.mp3 • #painhub',
+      name: 'pizdec FM (1/4)',
+      desc: 'music.mp3 • Трек 1',
       pos: '10%',
       type: 'mp3',
       tracks: [
-        { file: 'music.mp3',  title: 'GONE.Fludd – Высоко' },
-        { file: 'music2.mp3', title: 'Винтаж – Ева' },
-        { file: 'music3.mp3', title: 'huzzy b – HELLBOY 6+6+6' },
-        { file: 'music4.mp3', title: 'huzzy b – JUST DO IT' }
+        { file: 'music.mp3',  title: 'Трек 1' },
+        { file: 'music2.mp3', title: 'Трек 2' },
+        { file: 'music3.mp3', title: 'Трек 3' },
+        { file: 'music4.mp3', title: 'Трек 4' }
       ]
     },
     {
       freq: '99.2 FM',
-      name: 'Европа Плюс',
+      name: 'DFM • Russian Rap',
       desc: 'русский рэп и хип-хоп 24/7',
       pos: '28%',
       type: 'stream',
-      url: 'https://ep256.hostingradio.ru:8052/europaplus256.mp3'
+      url: 'https://dfm-russianrap.hostingradio.ru/russianrap96.aacp'
     },
     {
       freq: '101.7 FM',
       name: 'Record • Lo-Fi',
-      desc: 'спокойные биты в ночной поезд',
+      desc: 'ночные биты и чилл',
       pos: '46%',
       type: 'stream',
       url: 'https://radiorecord.hostingradio.ru/lofi96.aacp'
     },
     {
       freq: '104.4 FM',
-      name: 'Русское радио',
-      desc: 'Раскумар до Москвы',
+      name: 'Record • Deep',
+      desc: 'глубокий дип-хаус',
       pos: '64%',
       type: 'stream',
-      url: 'https://rusradio.hostingradio.ru/rusradio96.aacp'
+      url: 'https://radiorecord.hostingradio.ru/deep96.aacp'
     },
     {
       freq: '106.8 FM',
-      name: 'Радио рекорд',
-      desc: 'Не придумал',
+      name: 'SomaFM • Groove Salad',
+      desc: 'эмбиент и даунтемпо',
       pos: '82%',
       type: 'stream',
-      url: 'https://radiorecord.hostingradio.ru/rr_main96.aacp'
+      url: 'https://ice2.somafm.com/groovesalad-128-mp3'
     },
     {
       freq: '88.8 FM',
-      name: 'Частота Данилова',
-      desc: 'ночной сигнал 03:00 (офлайн-эфир)',
+      name: 'Ночной синт',
+      desc: 'офлайн-волна 03:00',
       pos: '94%',
       type: 'mystery'
     }
   ];
 
-  // Рабочие 24/7 YouTube-каналы
   const tvChannels = [
     'https://www.youtube.com/embed/jfKfPfyJRdk?autoplay=1&rel=0',
     'https://www.youtube.com/embed/ADt_RisXY0U?autoplay=1&rel=0',
@@ -931,8 +1003,17 @@
   const bgMusic = document.getElementById('bgMusic');
   const netRadio = document.getElementById('netRadio');
   const streamStatus = document.getElementById('streamStatus');
-
   bgMusic.loop = false;
+
+  function updateLocalTrackUI() {
+    const localStation = stations[0];
+    const track = localStation.tracks[mp3Index];
+    document.getElementById('trackLabel').innerText = `Трек ${mp3Index + 1} из ${localStation.tracks.length}`;
+    if (currentStation === 0) {
+      document.getElementById('radioName').innerText = `Наши треки (${mp3Index + 1}/4)`;
+      document.getElementById('radioDesc').innerText = `${track.file} • ${track.title}`;
+    }
+  }
 
   function playLocalTrack(idx) {
     const localStation = stations[0];
@@ -941,10 +1022,8 @@
 
     bgMusic.src = track.file;
     bgMusic.volume = 0.65;
-
+    updateLocalTrackUI();
     if (currentPhase === 'arrived' && currentStation === 0) {
-      document.getElementById('radioName').innerText = `pizdec fm (${mp3Index + 1}/4)`;
-      document.getElementById('radioDesc').innerText = `${track.file} • ${track.title}`;
       streamStatus.innerText = 'ЛОКАЛЬНЫЙ';
     }
 
@@ -959,16 +1038,32 @@
     });
   }
 
+  function prevLocalTrack() {
+    getAudioCtx();
+    audioOn = true;
+    mp3Failed = false;
+    playLocalTrack(mp3Index - 1);
+    document.getElementById('musicBtn').classList.add('playing');
+    document.getElementById('musicLbl').innerText = 'Играет';
+    document.getElementById('radioPlayBtn').innerText = '⏸ Пауза';
+  }
+
+  function nextLocalTrack() {
+    getAudioCtx();
+    audioOn = true;
+    mp3Failed = false;
+    playLocalTrack(mp3Index + 1);
+    document.getElementById('musicBtn').classList.add('playing');
+    document.getElementById('musicLbl').innerText = 'Играет';
+    document.getElementById('radioPlayBtn').innerText = '⏸ Пауза';
+  }
+
   bgMusic.addEventListener('ended', () => {
     if (audioOn) playLocalTrack(mp3Index + 1);
   });
 
-  netRadio.addEventListener('waiting', () => {
-    streamStatus.innerText = 'БУФЕР...';
-  });
-  netRadio.addEventListener('playing', () => {
-    streamStatus.innerText = 'В ЭФИРЕ';
-  });
+  netRadio.addEventListener('waiting', () => { streamStatus.innerText = 'БУФЕР...'; });
+  netRadio.addEventListener('playing', () => { streamStatus.innerText = 'В ЭФИРЕ'; });
   netRadio.addEventListener('error', () => {
     streamStatus.innerText = 'РЕЗЕРВ';
     startAmbientSynth('winter_lofi');
@@ -986,68 +1081,45 @@
       const len = Math.floor(c.sampleRate * 0.2);
       const buf = c.createBuffer(1, len, c.sampleRate);
       const data = buf.getChannelData(0);
-      for (let i = 0; i < len; i++) {
-        data[i] = (Math.random() * 2 - 1) * (1 - i / len);
-      }
+      for (let i = 0; i < len; i++) data[i] = (Math.random() * 2 - 1) * (1 - i / len);
       const src = c.createBufferSource();
       src.buffer = buf;
-
       const bp = c.createBiquadFilter();
       bp.type = 'bandpass';
       bp.frequency.value = 1400;
-
       const g = c.createGain();
-      g.gain.setValueAtTime(0.16, c.currentTime);
+      g.gain.setValueAtTime(0.15, c.currentTime);
       g.gain.exponentialRampToValueAtTime(0.001, c.currentTime + 0.2);
-
-      src.connect(bp);
-      bp.connect(g);
-      g.connect(c.destination);
+      src.connect(bp); bp.connect(g); g.connect(c.destination);
       src.start();
     } catch (e) {}
   }
 
-  function playNote(freq, dur = 1.6, type = 'sine', vol = 0.045) {
+  function playNote(freq, dur = 1.6, type = 'sine', vol = 0.04) {
     try {
       const c = getAudioCtx();
       const osc = c.createOscillator();
       const g = c.createGain();
       const flt = c.createBiquadFilter();
-
       osc.type = type;
       osc.frequency.setValueAtTime(freq, c.currentTime);
-
       flt.type = 'lowpass';
       flt.frequency.setValueAtTime(type === 'sine' ? 1800 : 900, c.currentTime);
-
       g.gain.setValueAtTime(0.0001, c.currentTime);
       g.gain.linearRampToValueAtTime(vol, c.currentTime + 0.08);
       g.gain.exponentialRampToValueAtTime(0.0001, c.currentTime + dur);
-
-      osc.connect(flt);
-      flt.connect(g);
-      g.connect(c.destination);
-
+      osc.connect(flt); flt.connect(g); g.connect(c.destination);
       osc.start();
       osc.stop(c.currentTime + dur + 0.05);
     } catch (e) {}
   }
 
-  function stopSynth() {
-    clearInterval(synthTimer);
-    synthTimer = null;
-  }
-
-  function stopNetRadio() {
-    netRadio.pause();
-    netRadio.removeAttribute('src');
-    netRadio.load();
-  }
+  function stopSynth() { clearInterval(synthTimer); synthTimer = null; }
+  function stopNetRadio() { netRadio.pause(); netRadio.removeAttribute('src'); netRadio.load(); }
 
   function startAmbientSynth(mode) {
     stopSynth();
     synthStep = 0;
-
     const chordsMap = {
       normal: [[220, 261.6, 329.6], [174.6, 220, 261.6], [196, 246.9, 293.7], [164.8, 196, 246.9]],
       winter: [[261.6, 311.1, 392.0, 523.3], [233.1, 293.7, 349.2, 466.2], [207.7, 261.6, 311.1, 415.3], [196.0, 246.9, 293.7, 392.0]],
@@ -1055,10 +1127,8 @@
       winter_lofi: [[293.7, 349.2, 440, 587.3], [261.6, 329.6, 392, 523.3], [220, 261.6, 329.6, 440], [246.9, 293.7, 370, 493.9]],
       mystery: [[130.8, 155.6, 196], [123.5, 146.8, 185], [110, 130.8, 164.8], [116.5, 146.8, 174.6]]
     };
-
     const seq = chordsMap[mode] || chordsMap.winter;
     const tempo = mode === 'final' ? 1400 : 2100;
-
     const tick = () => {
       if (!audioOn) return;
       const chord = seq[synthStep % seq.length];
@@ -1066,13 +1136,11 @@
         setTimeout(() => {
           if (!audioOn) return;
           const wave = mode === 'mystery' ? 'sawtooth' : (idx === chord.length - 1 ? 'triangle' : 'sine');
-          const vol = mode === 'mystery' ? 0.025 : 0.04;
-          playNote(f, 2.2, wave, vol);
+          playNote(f, 2.2, wave, mode === 'mystery' ? 0.024 : 0.04);
         }, idx * 140);
       });
       synthStep++;
     };
-
     tick();
     synthTimer = setInterval(tick, tempo);
   }
@@ -1147,18 +1215,19 @@
     getAudioCtx();
     currentStation = (currentStation + dir + stations.length) % stations.length;
     const st = stations[currentStation];
+    const trackBar = document.getElementById('trackBar');
+
     document.getElementById('radioFreq').innerText = st.freq;
+    document.getElementById('radioNeedle').style.left = st.pos;
 
     if (st.type === 'mp3') {
-      const track = st.tracks[mp3Index];
-      document.getElementById('radioName').innerText = `pizdec fm (${mp3Index + 1}/4)`;
-      document.getElementById('radioDesc').innerText = `${track.file} • ${track.title}`;
+      trackBar.classList.add('visible');
+      updateLocalTrackUI();
     } else {
+      trackBar.classList.remove('visible');
       document.getElementById('radioName').innerText = st.name;
       document.getElementById('radioDesc').innerText = st.desc;
     }
-
-    document.getElementById('radioNeedle').style.left = st.pos;
 
     playRadioStatic();
     if (!audioOn) audioOn = true;
@@ -1166,7 +1235,6 @@
   }
 
   function switchMediaMode(mode) {
-    mediaMode = mode;
     const radioBox = document.getElementById('radioBox');
     const tvBox = document.getElementById('tvBox');
     const tabRadio = document.getElementById('tabRadio');
@@ -1174,17 +1242,12 @@
     const tvFrame = document.getElementById('tvFrame');
 
     if (mode === 'tv') {
-      if (audioOn) {
-        audioOn = false;
-        syncAudioPlayback();
-      }
+      if (audioOn) { audioOn = false; syncAudioPlayback(); }
       radioBox.classList.add('hidden');
       tvBox.classList.add('active');
       tabRadio.classList.remove('active');
       tabTv.classList.add('active');
-      if (!tvFrame.src || tvFrame.src === window.location.href) {
-        tvFrame.src = tvChannels[0];
-      }
+      if (!tvFrame.src || tvFrame.src === window.location.href) tvFrame.src = tvChannels[0];
     } else {
       tvFrame.src = '';
       tvBox.classList.remove('active');
@@ -1200,64 +1263,22 @@
     document.getElementById('tvFrame').src = tvChannels[idx];
   }
 
-  // --- ЛОГИКА ТАЙМЕРА И ПЕРЕКЛЮЧЕНИЯ ФАЗ ---
+  // --- ЛОГИКА ТАЙМЕРА ---
   function applyPhase(phase) {
     if (currentPhase === phase) return;
     currentPhase = phase;
     document.body.setAttribute('data-phase', phase);
-
     const whisper = document.getElementById('phaseWhisper');
-    if (phase === 'winter') {
-      whisper.innerText = '❄️ Ты это видишь? 3 чёртовых дня.';
-    } else if (phase === 'final') {
-      whisper.innerText = '🔥 Финальные 24 часа.';
-    }
-
-    if (phase === 'arrived') {
-      spawnBurst();
-    }
-
-    if (audioOn) {
-      syncAudioPlayback();
-    }
+    if (phase === 'winter') whisper.innerText = 'чуть чуть.';
+    else if (phase === 'final') whisper.innerText = '🔥 Меньше 24 часов до 3 января.';
+    if (phase === 'arrived') spawnBurst();
+    if (audioOn) syncAudioPlayback();
   }
 
-  function updateCountdown() {
-    if (previewMode !== 'live') {
-      applyPhase(previewMode);
-      if (previewMode === 'normal') setDigits(5, 14, 28, new Date().getSeconds());
-      if (previewMode === 'winter') setDigits(2, 18, 42, 59 - new Date().getSeconds());
-      if (previewMode === 'final')  setDigits(0, 11, 24, 59 - new Date().getSeconds());
-      if (previewMode === 'arrived') setDigits(0, 0, 0, 0);
-      return;
-    }
-
-    const now = new Date();
-    const year = now.getFullYear();
-    const target = new Date(year, 11, 5, 0, 0, 0);
-
-    if (now.getTime() >= target.getTime()) {
-      applyPhase('arrived');
-      setDigits(0, 0, 0, 0);
-      return;
-    }
-
-    const diff = target.getTime() - now.getTime();
-    const d = Math.floor(diff / (1000 * 60 * 60 * 24));
-    const h = Math.floor((diff / (1000 * 60 * 60)) % 24);
-    const m = Math.floor((diff / (1000 * 60)) % 60);
-    const s = Math.floor((diff / 1000) % 60);
-
-    setDigits(d, h, m, s);
-
-    const hoursLeft = diff / (1000 * 60 * 60);
-    if (hoursLeft <= 24) {
-      applyPhase('final');
-    } else if (hoursLeft <= 72) {
-      applyPhase('winter');
-    } else {
-      applyPhase('normal');
-    }
+  function setProgress(pct) {
+    const clamped = Math.max(0, Math.min(100, pct));
+    document.getElementById('progressPct').innerText = clamped.toFixed(1) + '%';
+    document.getElementById('progressFill').style.width = clamped + '%';
   }
 
   function setDigits(d, h, m, s) {
@@ -1265,6 +1286,47 @@
     document.getElementById('hours').innerText = String(h).padStart(2, '0');
     document.getElementById('minutes').innerText = String(m).padStart(2, '0');
     document.getElementById('seconds').innerText = String(s).padStart(2, '0');
+    if (s !== lastSec) {
+      lastSec = s;
+      const cardS = document.getElementById('cardS');
+      cardS.classList.add('tick');
+      setTimeout(() => cardS.classList.remove('tick'), 180);
+    }
+  }
+
+  function updateCountdown() {
+    if (previewMode !== 'live') {
+      applyPhase(previewMode);
+      if (previewMode === 'normal') { setDigits(12, 8, 42, new Date().getSeconds()); setProgress(24.5); }
+      if (previewMode === 'winter') { setDigits(2, 16, 19, 59 - new Date().getSeconds()); setProgress(83.2); }
+      if (previewMode === 'final')  { setDigits(0, 11, 24, 59 - new Date().getSeconds()); setProgress(97.1); }
+      if (previewMode === 'arrived'){ setDigits(0, 0, 0, 0); setProgress(100); }
+      return;
+    }
+
+    const now = Date.now();
+    if (now >= TARGET_TS) {
+      applyPhase('arrived');
+      setDigits(0, 0, 0, 0);
+      setProgress(100);
+      return;
+    }
+
+    const total = TARGET_TS - START_TS;
+    const elapsed = now - START_TS;
+    setProgress((elapsed / total) * 100);
+
+    const diff = TARGET_TS - now;
+    const d = Math.floor(diff / (1000 * 60 * 60 * 24));
+    const h = Math.floor((diff / (1000 * 60 * 60)) % 24);
+    const m = Math.floor((diff / (1000 * 60)) % 60);
+    const s = Math.floor((diff / 1000) % 60);
+    setDigits(d, h, m, s);
+
+    const hoursLeft = diff / (1000 * 60 * 60);
+    if (hoursLeft <= 24) applyPhase('final');
+    else if (hoursLeft <= 72) applyPhase('winter');
+    else applyPhase('normal');
   }
 
   function handleBadgeTap() {
@@ -1287,7 +1349,7 @@
   setInterval(updateCountdown, 1000);
   updateCountdown();
 
-  // --- ХОЛСТ ЧАСТИЦ ---
+  // --- ХОЛСТ ЧАСТИЦ + ИНТЕРАКТИВНЫЙ ТАП-САЛЮТ ---
   const canvas = document.getElementById('bgCanvas');
   const ctx = canvas.getContext('2d');
   let W = 0, H = 0;
@@ -1299,38 +1361,47 @@
   window.addEventListener('resize', resize);
   resize();
 
-  const particles = Array.from({ length: 75 }, () => ({
+  const particles = Array.from({ length: 85 }, () => ({
     x: Math.random() * W,
     y: Math.random() * H,
-    size: Math.random() * 2 + 0.7,
-    speed: Math.random() * 0.6 + 0.25,
+    size: Math.random() * 2.1 + 0.7,
+    speed: Math.random() * 0.65 + 0.25,
     drift: (Math.random() - 0.5) * 0.7,
     alpha: Math.random() * 0.7 + 0.2
   }));
 
   const fireworks = [];
+
+  function spawnAt(cx, cy, count = 24) {
+    const colors = ['#ffd166', '#38bdf8', '#ff4d6d', '#a855f7', '#ffffff'];
+    const col = colors[Math.floor(Math.random() * colors.length)];
+    for (let i = 0; i < count; i++) {
+      const a = (Math.PI * 2 * i) / count + Math.random() * 0.25;
+      const spd = Math.random() * 4.2 + 1.2;
+      fireworks.push({
+        x: cx, y: cy,
+        vx: Math.cos(a) * spd,
+        vy: Math.sin(a) * spd,
+        life: 1,
+        col,
+        size: Math.random() * 2.5 + 1.3
+      });
+    }
+  }
+
   function spawnBurst() {
-    const colors = ['#ffd166', '#ff4d6d', '#ff8fa3', '#7dd3fc', '#ffffff'];
     for (let b = 0; b < 3; b++) {
       setTimeout(() => {
-        const cx = W * (0.25 + Math.random() * 0.5);
-        const cy = H * (0.18 + Math.random() * 0.3);
-        const col = colors[Math.floor(Math.random() * colors.length)];
-        for (let i = 0; i < 32; i++) {
-          const a = (Math.PI * 2 * i) / 32 + Math.random() * 0.2;
-          const spd = Math.random() * 4.5 + 1.5;
-          fireworks.push({
-            x: cx, y: cy,
-            vx: Math.cos(a) * spd,
-            vy: Math.sin(a) * spd,
-            life: 1,
-            col,
-            size: Math.random() * 2.8 + 1.5
-          });
-        }
+        spawnAt(W * (0.2 + Math.random() * 0.6), H * (0.16 + Math.random() * 0.3), 32);
       }, b * 360);
     }
   }
+
+  // Тап по экрану запускает искры (не мешая кнопкам)
+  document.addEventListener('pointerdown', (e) => {
+    if (e.target.closest('button, .badge, iframe')) return;
+    spawnAt(e.clientX, e.clientY, 18);
+  });
 
   setInterval(() => {
     if (currentPhase === 'arrived') spawnBurst();
@@ -1343,15 +1414,17 @@
       if (currentPhase === 'normal') {
         p.y -= p.speed * 0.45;
         if (p.y < -4) p.y = H + 4;
-        ctx.fillStyle = `rgba(255, 255, 255, ${p.alpha})`;
+        ctx.fillStyle = p.size > 1.9
+          ? `rgba(56, 189, 248, ${p.alpha})`
+          : `rgba(255, 255, 255, ${p.alpha})`;
       } else if (currentPhase === 'winter') {
-        p.y += p.speed * 1.65;
-        p.x += p.drift + 0.55;
+        p.y += p.speed * 1.75;
+        p.x += p.drift + 0.6;
         if (p.y > H + 4) { p.y = -4; p.x = Math.random() * W; }
-        if (p.x > W + 4) { p.x = -4; }
-        ctx.fillStyle = `rgba(210, 240, 255, ${Math.min(0.95, p.alpha + 0.2)})`;
+        if (p.x > W + 4) p.x = -4;
+        ctx.fillStyle = `rgba(224, 242, 254, ${Math.min(0.95, p.alpha + 0.2)})`;
       } else if (currentPhase === 'final') {
-        p.y -= p.speed * 1.9;
+        p.y -= p.speed * 2;
         p.x += Math.sin(p.y * 0.02) * 0.6;
         if (p.y < -4) { p.y = H + 4; p.x = Math.random() * W; }
         ctx.fillStyle = p.size > 1.7
@@ -1377,11 +1450,8 @@
       f.y += f.vy;
       f.vy += 0.05;
       f.vx *= 0.985;
-      f.life -= 0.015;
-      if (f.life <= 0) {
-        fireworks.splice(i, 1);
-        continue;
-      }
+      f.life -= 0.016;
+      if (f.life <= 0) { fireworks.splice(i, 1); continue; }
       ctx.globalAlpha = f.life;
       ctx.fillStyle = f.col;
       ctx.beginPath();
